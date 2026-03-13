@@ -1,61 +1,49 @@
 # Governed Autonomous AI Scientist System
 
-A modular Python 3.10+ system that automates AI research while enforcing governance for scientific rigor, budget safety, reproducibility, novelty, and statistical validity.
+A modular Python 3.10+ autonomous research pipeline that performs:
 
-## Highlights
-- Multi-agent loop: literature → planner → scientist → optimizer → governance → runner → evaluator → validator → critic → memory/graph → analyst → reports.
-- Governance layer (`core/governance.py`) enforcing:
-  - budget caps
-  - experiment uniqueness
-  - dataset integrity requirements
-  - split protocol requirements
-- Reproducibility guarantees with deterministic seeds and experiment metadata.
-- Statistical safeguards with t-tests, bootstrap CIs, and multiple-test correction.
-- Research memory graph powered by NetworkX.
-- Beautiful evening pink themed visualizations and interactive HTML dashboard.
+1. Paper search on arXiv
+2. LLM-based hypothesis generation
+3. Experiment design
+4. Experiment execution
+5. Self-critique loop
+6. Persistent memory updates
+7. Automated research report writing
 
-## Visual Features
-- **Leaderboard visualization** - Top performing experiments with gradient bars
-- **Metrics comparison** - Side-by-side comparison of precision, recall, accuracy, and F1
-- **Feature importance** - Horizontal bar charts showing most influential features
-- **Interactive HTML dashboard** - Real-time progress tracking with elegant evening pink theme
+## Architecture
 
-## Run
-
-### Quick Start with Sample Data
-1. Generate sample data:
-```bash
-python generate_sample_data.py
+```
+AI Scientist System
+├── Literature Agent (arXiv paper search)
+├── Hypothesis Agent (Gemini-backed idea generation)
+├── Experiment Designer (experiment specs)
+├── Experiment Runner (executes experiments)
+├── Critic Agent (self-critique feedback)
+├── Memory Store (papers/hypotheses/experiments/results)
+└── Report Agent (auto scientific report)
 ```
 
-2. Run the system:
-```bash
-python main.py
-```
-
-### Custom Dataset
-1. Place datasets in `data/train.csv`, `data/validation.csv`, `data/holdout.csv` with a `target` column.
-2. Gemini keys are preconfigured in `config/settings.py`; optionally override via `GEMINI_KEY_1..4`.
-3. Execute:
-
-```bash
-python main.py
-```
-
-Artifacts are written under `artifacts/`:
-- `artifacts/reports/` - HTML dashboards and visualizations
-- `artifacts/logs/` - System logs
-- `artifacts/checkpoints/` - Research state snapshots
-
-## Dependencies
-
-Install the runtime dependencies before running:
+## Install
 
 ```bash
 pip install -r requirements.txt
 ```
 
-Or manually:
+## Run
+
 ```bash
-pip install numpy pandas scipy scikit-learn matplotlib networkx
+python main.py
 ```
+
+Outputs:
+- `memory/papers.json`
+- `memory/hypotheses.json`
+- `memory/experiments.json`
+- `memory/results.json`
+- `artifacts/reports/final_research_report.md`
+- `artifacts/reports/research_summary.json`
+
+## Notes
+
+- arXiv search requires network access.
+- Gemini usage is optional. If Gemini API keys are missing (`GEMINI_API_KEY` or `GEMINI_KEY_1..4`), the system falls back to deterministic local responses, so the pipeline still runs without errors.
