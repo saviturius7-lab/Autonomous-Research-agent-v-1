@@ -1,0 +1,38 @@
+[
+  {
+    "hypothesis": "Feature interactions among top-ranked variables improve F1 over single-feature baselines.",
+    "model": "RandomForest",
+    "features": "all",
+    "objective": "maximize_f1",
+    "trials": 20,
+    "hyperparameters": {
+      "n_estimators": 200,
+      "max_depth": null,
+      "random_state": 42
+    }
+  },
+  {
+    "hypothesis": "Class-balanced sampling improves minority class recall without major precision loss.",
+    "model": "RandomForest",
+    "features": "all",
+    "objective": "maximize_f1",
+    "trials": 20,
+    "hyperparameters": {
+      "n_estimators": 200,
+      "max_depth": null,
+      "random_state": 42
+    }
+  },
+  {
+    "hypothesis": "Shallow model ensembles can outperform a single tuned model under fixed compute budgets.",
+    "model": "RandomForest",
+    "features": "all",
+    "objective": "maximize_f1",
+    "trials": 20,
+    "hyperparameters": {
+      "n_estimators": 200,
+      "max_depth": null,
+      "random_state": 42
+    }
+  }
+]

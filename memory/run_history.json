@@ -1,0 +1,60 @@
+[
+  {
+    "query": "machine learning feature engineering",
+    "papers_found": 5,
+    "hypotheses_generated": 3,
+    "experiments_run": 3,
+    "top_result": {
+      "experiment": {
+        "hypothesis": "Class-balanced sampling improves minority class recall without major precision loss.",
+        "model": "RandomForest",
+        "features": "all",
+        "objective": "maximize_f1",
+        "trials": 20,
+        "hyperparameters": {
+          "n_estimators": 200,
+          "max_depth": null,
+          "random_state": 42
+        }
+      },
+      "status": "completed",
+      "metrics": {
+        "accuracy": 0.8572,
+        "precision": 0.8272,
+        "recall": 0.8472,
+        "f1": 0.837
+      },
+      "notes": "Simulated deterministic execution"
+    },
+    "report_path": "artifacts/reports/final_research_report.md"
+  },
+  {
+    "query": "machine learning feature engineering",
+    "papers_found": 5,
+    "hypotheses_generated": 3,
+    "experiments_run": 3,
+    "top_result": {
+      "experiment": {
+        "hypothesis": "Class-balanced sampling improves minority class recall without major precision loss.",
+        "model": "RandomForest",
+        "features": "all",
+        "objective": "maximize_f1",
+        "trials": 20,
+        "hyperparameters": {
+          "n_estimators": 200,
+          "max_depth": null,
+          "random_state": 42
+        }
+      },
+      "status": "completed",
+      "metrics": {
+        "accuracy": 0.8572,
+        "precision": 0.8272,
+        "recall": 0.8472,
+        "f1": 0.837
+      },
+      "notes": "Simulated deterministic execution"
+    },
+    "report_path": "artifacts/reports/final_research_report.md"
+  }
+]
